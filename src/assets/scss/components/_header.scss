@@ -1,0 +1,95 @@
+header {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+}
+
+.header-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Visma {
+    width: 108px;
+    height: 30px;
+}
+
+.header-wrapper ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.header-wrapper ul li {
+    font-family: PT Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+a.active {
+    color: darkred;
+}
+
+
+.header-search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.header-search img {
+    width: 24px;
+    height: 24px;
+}
+
+.header-search input {
+    width: 150px;
+    height: 24px;
+    border: none;
+    border-bottom: 1px solid #333;
+    font-family: PT Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+    background: none;
+    outline: none;
+}
+
+.toLanguage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.toLanguage h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+}
+
+.toLanguage img {
+    width: 10px;
+    height: 5px;
+}
