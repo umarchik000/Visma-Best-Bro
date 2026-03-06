@@ -1,0 +1,55 @@
+.Up {
+    width: 100%;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    background: #e4e3ed;
+}
+
+.Up-h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.Section-News {
+    display: flex;
+    align-items: center;
+}
+
+.News-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 80px;
+}
+
+.News-wrapper h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #333;
+    width: 860px;
+}
+
+.All-News {
+    width: 860px;
+    font-family: PT Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+}

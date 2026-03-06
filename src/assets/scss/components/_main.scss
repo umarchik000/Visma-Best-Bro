@@ -1,0 +1,269 @@
+.section-1 {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 750px;
+    background: url(/src/assets/icons/Rectangle\ 23.png) center no-repeat;
+    background-size: cover;
+}
+
+.section-1-wrapper {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.sec-1-context {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 67px;
+}
+
+.sec-1-context h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+.sec-1-context h2 {
+    font-family: PT Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+.sec-1-context p {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.services {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 640px;
+}
+
+.blue-box {
+    width: 306px;
+    height: 250px;
+    border-radius: 20px;
+    background: #5DB7DE;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: 30px;
+    gap: 118px;
+}
+
+.blue-box h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 19px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+
+.section-2 {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 150px;
+}
+
+.section-2-wrapper {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.sec-2-services {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sec-2-services h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+}
+
+.PDF {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.PDF p {
+    width: 250px;
+    font-family: PT Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #3D348B;
+}
+
+.PDF button {
+    width: 46px;
+    height: 34px;
+    background: #5DB7DE;
+    border: none;
+    color: #fff;
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 13px;
+    line-height: 140%;
+    border-radius: 10px;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+}
+
+.sec-2-servis {
+    width: 857px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.darkBlue {
+    width: 416px;
+    height: 223px;
+    background: #3D348B;
+    border-radius: 20px;
+    padding: 30px;
+    gap: 118px;
+    display: flex;
+    flex-direction: column;
+}
+
+.darkBlue h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 19px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+.section-3 {
+    width: 100%;
+    height: 876px;
+    background: #e4e3ed;
+    display: flex;
+    align-items: center;
+}
+
+.section-3-wrapper {
+    width: 100%;
+    display: flex;
+    align-content: start;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.sec-3-context {
+    width: 636px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+}
+
+.sec-3-About {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+    position: absolute;
+    left: 0;
+    bottom: 580px;
+}
+
+.sec-3-context p {
+    font-family: PT Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #333;
+}
+
+.wrap-p {
+    display: flex;
+    align-items: start;
+    gap: 24px;
+}
+
+.wrap-p img {
+    width: 6px;
+    height: 120px;
+}
+
+.wrap-p p {
+    line-height: 200%;
+}
+
+.sec-3-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sec-3-box {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background: #5DB7DE;
+    border-radius: 20px;
+    width: 526px;
+    height: 170px;
+    gap: 38px;
+}
+
+.sec-3-box h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 1%;
+    color: #fff;
+}
+
+.img-news {
+    margin-top: 150px;
+}
