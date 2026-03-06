@@ -71,6 +71,7 @@ export default function Footer() {
                         </div>
                     </div>
                 </div>
+                <h1 className="Foot-h1">все права защищены АО VISMA</h1>
             </footer>
 
         </>

@@ -1,5 +1,6 @@
 footer {
     width: 100%;
+    position: relative;
 }
 
 .footer-wrapper {
@@ -99,4 +100,20 @@ footer {
     line-height: 220%;
     letter-spacing: 0%;
     color: #fff;
+}
+
+.Foot-h1 {
+    font-family: PT Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 10%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #fff;
+    position: absolute;
+    left: 43%;
+    opacity: 0.5;
+    bottom: 30px;
 }
